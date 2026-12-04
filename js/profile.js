@@ -20,7 +20,7 @@ window.SELENE_PROFILE = {
   ],
   deckStudyTitle: 'Meu estudo no Baralho Lenormand',
   deckStudyText:
-    'Minha prática nasce do estudo contínuo da escola clássica do Petit Lenormand — as 36 cartas tradicionais, suas combinações, casas e polaridades. Ao unir técnica estruturada, leitura intuitiva e constante aprofundamento nos métodos de tiragem, busco entregar respostas diretas, profundas e verdadeiramente úteis para o seu dia a dia.',
+    'Minha prática nasce do estudo contínuo — as 36 cartas tradicionais, suas combinações, casas e polaridades. Ao unir técnica estruturada, leitura intuitiva e constante aprofundamento nos métodos de tiragem, busco entregar respostas diretas, profundas e verdadeiramente úteis para o seu dia a dia.',
 
   // Horário de Atendimento (edite conforme sua agenda real)
   schedule: {
@@ -33,16 +33,16 @@ window.SELENE_PROFILE = {
   // Contato (substitua pelos seus dados reais)
   contact: {
     // Coloque DDI + DDD + número sem espaços ou traços. Ex: 5511999999999
-    whatsappNumber: '5500999999999',
-    whatsappDisplay: '(00) 99999-9999',
+    whatsappNumber: '55 31 997234448',
+    whatsappDisplay: '(31) 99723-4448',
     instagramHandle: '@selenelenormand',
     instagramUrl: 'https://instagram.com/selenelenormand',
   },
 
   // Pagamento via Pix (substitua pela sua chave Pix real)
   pix: {
-    keyType: 'Chave Pix (E-mail / CPF / Aleatória)',
-    keyValue: 'sua-chave-pix@exemplo.com',
+    keyType: '31997234448',
+    keyValue: 'yasminteixeirasantos@gmail.com',
     holderName: 'Selene Lenormand',
     instructions:
       'O pagamento é realizado via Pix antes do início da tiragem. Após transferir, basta enviar o comprovante no WhatsApp junto com seu nome completo e data de nascimento.',

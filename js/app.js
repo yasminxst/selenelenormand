@@ -19,20 +19,20 @@
 
   const NAV_LINKS = [
     { href: '#inicio', label: 'Início' },
-    { href: '#sobre', label: 'Quem sou eu' },
     { href: '#avulsas', label: 'Avulsas' },
     { href: '#metodos-amorosos', label: 'Amorosos' },
     { href: '#metodos-financeiros', label: 'Financeiros' },
     { href: '#metodos-pessoais', label: 'Vida Pessoal' },
+    { href: '#sobre', label: 'Quem sou eu' },
   ];
 
   const FOOTER_LINKS = [
     { href: '#inicio', label: 'Início' },
-    { href: '#sobre', label: 'Quem sou eu & Pix' },
     { href: '#avulsas', label: 'Perguntas Avulsas' },
     { href: '#metodos-amorosos', label: 'Métodos Amorosos' },
     { href: '#metodos-financeiros', label: 'Métodos Financeiros' },
     { href: '#metodos-pessoais', label: 'Vida Pessoal' },
+    { href: '#sobre', label: 'Quem sou eu & Pix' },
   ];
 
   // ---------------------------------------------------------------------------
@@ -874,10 +874,10 @@
         'main',
         null,
         h(HeroSection),
-        h(AboutSection),
         h(SingleQuestionsSection),
         h(MethodsSection),
-        h(PersonalMethodsSection)
+        h(PersonalMethodsSection),
+        h(AboutSection)
       ),
       h(Footer)
     );
