@@ -4,7 +4,7 @@
 // horários de atendimento e texto de apresentação.
 // =============================================================================
 
-export const PROFILE = {
+window.SELENE_PROFILE = {
   brandName: 'Selene Lenormand',
   tagline: 'Cartomancia & Baralho Cigano',
   heroHeadline: 'Clareza, acolhimento e direção através das cartas',
@@ -49,9 +49,9 @@ export const PROFILE = {
   },
 };
 
-export function buildWhatsAppUrl(customMessage) {
+window.buildWhatsAppUrl = function buildWhatsAppUrl(customMessage) {
   const defaultMsg =
     'Olá, Selene! Vim pelo seu portfólio e gostaria de agendar uma leitura no Baralho Lenormand.';
   const text = encodeURIComponent(customMessage || defaultMsg);
-  return `https://wa.me/${PROFILE.contact.whatsappNumber}?text=${text}`;
-}
+  return 'https://wa.me/' + window.SELENE_PROFILE.contact.whatsappNumber + '?text=' + text;
+};
